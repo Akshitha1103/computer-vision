@@ -1,0 +1,11 @@
+numpy 
+Pillow 
+joblib 
+tqdm 
+matplotlib 
+torch 
+torchvision 
+transformers 
+scipy 
+opencv-python 
+notebook 
